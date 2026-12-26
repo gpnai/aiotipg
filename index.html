@@ -1,23 +1,819 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
+  <title>2027 포터2 보험료 비교·일렉트릭·화물차 특약 할인 기준</title>
+  <meta name="description" content="2027년 포터2 보험료 비교 가이드. 포터2 일렉트릭과 LPG의 차량가액·자차 요율 차이, 화물 4종 업무용·영업용 구분, 마일리지·배터리 특약 할인 및 실전 시뮬레이션을 정리했습니다." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="date" content="2026-12-26" />
+  <meta name="last-modified" content="2026-12-26" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="2027 포터2 보험료 비교·일렉트릭·화물차 특약 할인 기준" />
+  <meta property="og:description" content="2027년 포터2 보험료 비교 가이드. 포터2 일렉트릭과 LPG의 차량가액·자차 요율 차이, 화물 4종 업무용·영업용 구분, 마일리지·배터리 특약 할인 및 실전 시뮬레이션을 정리했습니다." />
+  <meta property="article:published_time" content="2026-12-26T00:00:00+09:00" />
+  <meta property="article:modified_time" content="2026-12-26T00:00:00+09:00" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f9fc;
+      --border: #dce3ec;
+      --text: #1b2430;
+      --muted: #526071;
+      --accent: #0f4c81;
+      --accent-soft: #eaf2fa;
+      --warn-bg: #fff8eb;
+      --warn-border: #e5b869;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      line-height: 1.68;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 18px 48px;
+    }
+    header.page-header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+    }
+    .meta-line {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: 1.85rem;
+      line-height: 1.32;
+      margin: 0 0 14px;
+      color: #0e1726;
+    }
+    h2 {
+      font-size: 1.35rem;
+      line-height: 1.38;
+      margin: 34px 0 12px;
+      padding-left: 10px;
+      border-left: 4px solid var(--accent);
+      color: #0e1726;
+    }
+    h3 {
+      font-size: 1.1rem;
+      line-height: 1.42;
+      margin: 22px 0 8px;
+      color: #16293d;
+    }
+    p { margin: 0 0 12px; }
+    ul, ol { margin: 0 0 14px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .summary-box {
+      background: var(--accent-soft);
+      border: 1px solid #c5daf0;
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
+    }
+    .summary-box strong { color: var(--accent); }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 28px;
+    }
+    nav.toc h2 {
+      font-size: 1rem;
+      border-left: none;
+      padding-left: 0;
+      margin: 0 0 8px;
+    }
+    nav.toc ol {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 4px 18px;
+      font-size: 0.94rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    nav.toc a:hover { text-decoration: underline; }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0 20px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 580px;
+      font-size: 0.93rem;
+    }
+    caption {
+      text-align: left;
+      font-weight: 700;
+      padding: 10px 12px;
+      background: #eef3f8;
+      border-bottom: 1px solid var(--border);
+      color: #102a43;
+      font-size: 0.94rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+      font-weight: 700;
+      color: #1c2d41;
+    }
+    tr:last-child td { border-bottom: none; }
+    dl {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 14px 0 20px;
+    }
+    dt {
+      font-weight: 700;
+      color: var(--accent);
+      margin-top: 10px;
+    }
+    dt:first-child { margin-top: 0; }
+    dd {
+      margin: 4px 0 10px 0;
+      padding-left: 10px;
+      border-left: 2px solid #cbd5e1;
+    }
+    .sim-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+    .notice-box {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 14px 0 20px;
+      font-size: 0.94rem;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+    }
+    .faq-item:last-child { border-bottom: none; }
+    footer.page-footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    @media (max-width: 640px) {
+      h1 { font-size: 1.5rem; }
+      h2 { font-size: 1.2rem; }
+      body { font-size: 15px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "#webpage",
+        "name": "2027 포터2 보험료 비교·일렉트릭·화물차 특약 할인 기준",
+        "description": "2027년 포터2 보험료 비교 가이드. 포터2 일렉트릭과 LPG의 차량가액·자차 요율 차이, 화물 4종 업무용·영업용 구분, 마일리지·배터리 특약 할인 및 실전 시뮬레이션을 정리했습니다.",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26"
+      },
+      {
+        "@type": "Article",
+        "@id": "#article",
+        "isPartOf": { "@id": "#webpage" },
+        "headline": "2027 포터2 보험료 비교: 일렉트릭·LPG 요율 구조, 화물차 특약 및 실무 기준 총정리",
+        "description": "2027년도 자동차보험 갱신·신규 가입 기준 포터2 일렉트릭과 LPG의 보험료 산정 구조, 할인·할증 등급, 화물 4종 및 전기차 전용 특약, 실무 분쟁 예외 기준과 3가지 실전 시뮬레이션을 제공합니다.",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "keywords": [
+          "포터2 보험료 비교",
+          "포터2 일렉트릭 보험료",
+          "화물차 자동차보험",
+          "전기차 화재안심보험",
+          "배터리 신가보상 특약",
+          "자동차보험 가입경력 인정제도"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#faq",
+        "isPartOf": { "@id": "#webpage" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "포터2 일렉트릭과 포터2 LPG 중 어떤 모델이 자동차보험료가 더 비싼가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "동일 운전자 조건과 담보 구성에서는 출고가격과 차량기준가액이 약 2배 높은 포터2 일렉트릭의 자기차량손해(자차) 보험료가 포터2 LPG보다 높게 산출되는 경향이 있습니다. 다만 마일리지 전기차 추가 할인이나 첨단안전장치 장착 할인, 보험사별 화물 4종 손해율 차이에 따라 최종 합계 보험료 격차는 달라지므로 동일 조건으로 직접 비교 견적을 확인해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "1톤 화물차 포터2를 개인소유 업무용으로 가입할 때도 마일리지나 안전운전 할인을 받을 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "개인소유 초소형·경·4종 화물차로 업무용 자동차보험에 가입하면 주요 손해보험사의 마일리지(주행거리) 특약, UBI 안전운전 점수 특약, 첨단안전장치(FCA·LKA) 및 블랙박스 할인을 대부분 적용받을 수 있습니다. 단, 승용차와 달리 마일리지 인정 주행거리 상한이 짧거나(일부 보험사 연 7,000km 이하 등) 안전운전·블랙박스 할인율이 업무용 별도 요율로 낮게 책정되며 법인·영업용 화물차는 일부 특약 가입이 제한됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "개인용이나 업무용으로 가입한 포터2로 유상 배달이나 용달 영업을 하면 어떻게 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "자가용(비사업용) 업무용 자동차보험에 가입한 포터2로 요금이나 대가를 받고 반복적으로 화물을 운송하는 유상운송 중 사고를 내면 대인배상Ⅱ·대물배상·자기차량손해 등 임의보험 보상이 면책(거절)될 수 있습니다. 유상 운송에 사용하려면 화물자동차 운수사업법상 영업용 번호판 등록과 영업용 자동차보험 가입이 필수입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "전기차 화재안심보험이 적용되면 포터2 일렉트릭의 대물배상 한도를 낮춰도 괜찮나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "전기차 화재안심보험이 적용되더라도 포터2 일렉트릭의 자동차보험 대물배상 한도는 최소 5억 원에서 10억 원 이상으로 설정하는 것이 안전합니다. 전기차 화재안심보험은 최초 등록 후 만 10년 이내 차량의 주차·충전 중 화재로 인한 제3자 대물 피해만 보장하므로, 주행 중 고가 수입차 추돌이나 교차로 다중 추돌 손해는 개인 자동차보험 대물배상 한도 내에서만 보상되기 때문입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "포터2 일렉트릭 배터리 신가보상 특약은 주행거리 증가에 따른 배터리 노후화도 보상하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "전기차 배터리 신가보상 특약은 교통사고 등 보험증권에서 정한 우연한 사고로 구동용 배터리가 직접 파손되어 새 부품으로 교체해야 할 때 감가상각액을 보상하는 특약입니다. 주행거리 누적에 따른 자연적인 배터리 성능 저하(SOH 하락)나 노후화, 제조 결함으로 인한 교체는 보상 대상에서 제외됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "자차 수리비가 50만 원이나 300만 원이 나왔을 때 자기부담금 20%는 실제로 얼마를 내나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "자기차량손해 자기부담금 20%(최저 20만 원~최고 50만 원) 조건에서는 수리비가 50만 원일 때 계산값(10만 원)이 아닌 최저 한도 20만 원을 부담하고, 수리비가 300만 원일 때는 계산값(60만 원)이 아닌 최고 한도 50만 원만 부담합니다. 수리비가 100만 원 초과 250만 원 미만 구간에서만 정확히 수리비의 20%를 부담하게 됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "부모님과 공동명의로 등록하거나 운전자를 중도 추가할 때 경력 인정과 보장 효력은 언제부터 생기나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "공동명의 차량이라도 자동차보험의 기명피보험자 1인 기준으로 요율이 산정되므로 다른 공동명의자가 추후 본인 보험 가입 시 경력을 인정받으려면 종피보험자(가입경력 인정대상자)로 별도 등록해야 합니다. 또한 운전자 범위 변경이나 단기운전자확대특약은 일반적으로 신청 다음 날 0시(24시)부터 보장 효력이 발생하며, 즉시 보장이 필요할 때는 보험사의 실시간 변경 지원 여부나 원데이자동차보험을 별도로 확인해야 합니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <div class="meta-line">
+        적용 대상: 2027년도 자동차보험 신규·갱신 대비 | 최종 확인 기준일: <time datetime="2026-12-26" data-auto-date="latest">2026-12-26</time>
+      </div>
+      <h1>2027 포터2 보험료 비교: 일렉트릭·LPG 요율 구조, 화물차 특약 및 실무 기준</h1>
+      <div class="summary-box" role="region" aria-label="핵심 요약">
+        <strong>핵심 결론 요약(BLUF):</strong> 2027년 적용 기준 포터2 보험료는 <strong>화물 4종(1톤 소형 화물)</strong> 분류에 따라 <strong>① 연료·차량가액(일렉트릭 vs LPG)</strong>, <strong>② 사용 용도(개인소유 업무용 vs 영업용)</strong>, <strong>③ 운전경력(최대 3년 인정)·무사고 등급(1Z~29P)</strong>, <strong>④ 화물차·전기차 전용 특약 조합</strong>에 의해 결정됩니다. 포터2 일렉트릭은 차량기준가액이 높아 자차 보험료 비중이 크고 배터리·충전 위험 관리가 필수이며, 2026년 하반기 시행된 <strong>전기자동차 화재안심보험(주차·충전 중 최대 150억 원)</strong>과 <strong>경상환자 8주 초과 치료 심사제</strong>까지 반영해 담보와 특약을 설계해야 불필요한 보험료 지출과 보상 공백을 동시에 막을 수 있습니다.
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="문서 목차">
+      <h2>목차</h2>
+      <ol>
+        <li><a href="#sec-structure">포터2 보험료 산정 구조와 할인·할증 원리</a></li>
+        <li><a href="#sec-model-diff">포터2 일렉트릭 vs LPG 차량가액·차종 기준</a></li>
+        <li><a href="#sec-riders">화물 4종·전기차 주요 특약 요건 및 할인율 범위</a></li>
+        <li><a href="#sec-disputes">실무 분쟁·예외 기준 5대 체크포인트</a></li>
+        <li><a href="#sec-laws-2027">2027년 적용 최신 자동차·전기차 보험 제도 근거</a></li>
+        <li><a href="#sec-simulations">조건 변경 전/후 실전 시뮬레이션 3건</a></li>
+        <li><a href="#sec-faq">자주 묻는 질문 (FAQ)</a></li>
+      </ol>
     </nav>
+
     <main>
-      <h1>Home page</h1>
+      <article>
+        <section id="sec-structure">
+          <h2>1. 포터2 보험료 산정 구조와 할인·할증 원리</h2>
+          <p>
+            포터2 자동차보험료는 <strong>기본보험료(차종·용도·차량가액) × 특약·운전자 요율(연령·운전경력·범위) × 우량할인·불량할증등급 × 사고건수별 특성요율</strong>의 곱으로 산출되며, 여기에 마일리지·UBI·첨단안전장치 등 개별 할인특약이 반영됩니다. 소형 화물차(적재정량 1톤 이하 4종 화물)는 개인 소유라도 승용차가 아닌 <strong>업무용 자동차보험</strong>(또는 운송사업용인 경우 <strong>영업용 자동차보험</strong>) 요율 체계로 가입하게 됩니다.
+          </p>
+
+          <h3>연령·운전경력·무사고 등급(1Z~29P) 작동 구조</h3>
+          <p>
+            보험가입경력이 짧거나 연령이 낮을수록 사고위험도가 높게 평가되어 높은 요율이 부과되며, 최초 가입자에게는 <strong>할인·할증 11Z등급</strong>과 <strong>가입경력 1년 미만 요율(100.0%)</strong>이 적용됩니다. 이후 1년 무사고마다 등급이 1단계씩 상향(최고 29P등급까지 할인)되고, 부모 차량 종피보험자·군 운전병·장기렌터카 등 인정 경력을 합산해 최대 3년 이상 경력을 채우면 참조순보험요율 기준 경력요율이 대폭 낮아집니다.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>표 1. 자동차보험 가입경력요율·할인할증등급·사고점수 산정 원리 (금융위원회·금융감독원·보험개발원 기준)</caption>
+              <thead>
+                <tr>
+                  <th>평가 항목</th>
+                  <th>세부 구간 및 기준</th>
+                  <th>요율 변화 및 적용 원리</th>
+                  <th>포터2 가입 시 유의점</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>보험가입경력 요율</strong><br />(참조순보험요율 기준)</td>
+                  <td>최초(1년 미만) / 1년 / 2년 / 3년 이상</td>
+                  <td>최초 <strong>100.0%</strong> → 1년 <strong>79.7%</strong> → 2년 <strong>72.7%</strong> → 3년 이상 <strong>71.1%</strong> (최대 28.9% 절감)</td>
+                  <td>기명피보험자 외 종피보험자(계약당 최대 2명)·군 운전병·관공서·법인 운전직·장기렌터카 경력 합산 최대 3년 인정</td>
+                </tr>
+                <tr>
+                  <td><strong>우량할인·불량할증 등급</strong></td>
+                  <td>1Z ~ 29P (총 29개 등급, 최초 11Z)</td>
+                  <td>3년간 무사고 시 매년 1등급 상승(할인), 사고 시 사고점수 1점당 1등급 하락(1등급 하락 시 통상 약 7%대 인상 영향)</td>
+                  <td>직전 3년 내 유사고 이력이 있으면 무사고 경력 인정 제한; 차량 교체(대체) 시 동일 차종 간 등급 승계 원칙 확인 필수</td>
+                </tr>
+                <tr>
+                  <td><strong>사고건수별 특성요율</strong></td>
+                  <td>직전 1년 및 3년 사고 건수</td>
+                  <td>물적사고 할증기준금액 이하(0.5점) 소액 사고라도 건수에 따라 직전 1년 사고 시 약 7~60% 수준 추가 할증 가능</td>
+                  <td>화물차는 후진·적재함 접촉 사고 빈도가 높아 소액 사고 반복 처리 시 3년간 특성요율 할증 부담이 큼</td>
+                </tr>
+                <tr>
+                  <td><strong>운전자 범위·연령 한정</strong></td>
+                  <td>누구나 / 가족 / 부부 / 기명1인 및 만 연령</td>
+                  <td>실제 운전자만 남기고 1인 한정·만 30세/35세 이상 등으로 좁힐수록 대인·대물·자차 기본 요율 큰 폭 절감</td>
+                  <td>직원·가족이 번갈아 운전하는 포터2는 단 1회라도 범위 밖 운전자 사고 시 대인배상Ⅰ 외 면책 위험 발생</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec-model-diff">
+          <h2>2. 포터2 일렉트릭 vs LPG 차량가액·차종 기준 비교</h2>
+          <p>
+            2027년 대비 포터2 보험료 비교에서 가장 큰 보험료 격차를 만드는 변수는 내연기관(LPG 터보)과 전기차(포터2 일렉트릭)의 <strong>출고가격 및 차량기준가액 차이</strong>입니다. 포터2 일렉트릭 일반 모델의 신차 가격대는 약 4,350만~4,645만 원(특장차 약 4,878만~5,524만 원)으로 포터2 LPG(약 2,141만~2,326만 원대) 대비 약 2배 수준이므로, 차량가액에 비례하는 <strong>자기차량손해(자차) 보험료</strong> 비중이 현저히 높아집니다.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>표 2. 포터2 파워트레인·용도별 보험료 구조 및 차량모델등급 비교 기준</caption>
+              <thead>
+                <tr>
+                  <th>비교 구분</th>
+                  <th>포터2 LPG (2WD·4WD)</th>
+                  <th>포터2 일렉트릭 (EV 60.4kWh급)</th>
+                  <th>포터2 일렉트릭 특장차 (내장탑·윙바디·파워게이트)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>보험 보종 분류</strong></td>
+                  <td>개인/법인 소유 업무용(화물 4종) 또는 영업용</td>
+                  <td>개인/법인 소유 업무용(화물 4종) 또는 영업용</td>
+                  <td>업무용 또는 영업용 (특장 구조 변경·추가부속품 반영)</td>
+                </tr>
+                <tr>
+                  <td><strong>차량기준가액 수준</strong></td>
+                  <td>상대적으로 낮음 (신차 약 2,141만~2,326만 원대 기준)</td>
+                  <td>높음 (신차 약 4,350만~4,645만 원대 기준, 보조금 차감 전 가액 평가)</td>
+                  <td>매우 높음 (기본 차체 + 탑·전동 리프트 등 약 4,878만~5,524만 원대)</td>
+                </tr>
+                <tr>
+                  <td><strong>차량모델등급 영향</strong></td>
+                  <td>[직접 확인 필요: 보험개발원 차량모델등급 및 차량기준가액 조회]</td>
+                  <td>고전압 배터리·전력제어장치 수리 단가 반영 [직접 확인 필요: 보험개발원 차량모델등급 조회]</td>
+                  <td>특장 장치 손상·복원 비용 반영, 추가부속품 미신고 시 보상 제외 분쟁 위험</td>
+                </tr>
+                <tr>
+                  <td><strong>핵심 담보·특약 포인트</strong></td>
+                  <td>대물배상 한도, 적재물 낙하·후진 사고 대비, 자차 자기부담금 설정</td>
+                  <td>배터리 신가보상 특약, 충전 중 감전·화재 상해, 견인거리 100km 확대, 마일리지 친환경 우대</td>
+                  <td>출고 후 장착 특장·블랙박스·냉동기 등 부속품 가액 별도 증빙·고지 필수</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="notice-box">
+            <strong>화물차 차량기준가액 주의사항:</strong> 전기차 구매 시 국고·지자체 보조금을 받아 실구매가가 낮아졌더라도, 자동차보험의 자기차량손해 보험가입금액은 보조금 차감 전 출고가 기반의 <strong>보험개발원 차량기준가액표</strong>를 기준으로 책정됩니다. 실제 정확한 차종별 차량가액과 차량모델등급(1~26등급 체계)은 분기별 갱신 자료인 <strong>[직접 확인 필요: 보험개발원 차량모델등급 및 차량기준가액 조회]</strong>에서 확인해야 합니다.
+          </div>
+        </section>
+
+        <section id="sec-riders">
+          <h2>3. 화물 4종·전기차 주요 특약 요건 및 할인율 범위</h2>
+          <p>
+            금융감독원 기준 자동차보험의 각종 할인특약은 가입 시 자동으로 적용되지 않으며, 계약자가 요건을 충족한 뒤 직접 선택·사진 등록·전산 조회를 거쳐야 보험료가 내려갑니다. 특히 포터2는 <strong>업무용(개인소유 화물 4종)</strong>과 <strong>전기차(일렉트릭)</strong> 조건이 겹치므로 승용차용 특약과 달리 적용 여부 및 할인율 구간을 분리해 확인해야 합니다.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>표 3. 2027년 대비 포터2(화물 4종)·전기차 주요 할인 및 보장 특약 요건·통상 할인율 범위</caption>
+              <thead>
+                <tr>
+                  <th>특약 구분</th>
+                  <th>적용 요건 (화물 4종·일렉트릭 기준)</th>
+                  <th>통상 할인율 범위 / 보장 기준</th>
+                  <th>실무 체크 및 제한 사항</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>마일리지(주행거리) 할인</strong></td>
+                  <td>개인소유 화물 4종 업무용 가입 가능(계기판 사진 또는 운행장치 등록); 일부 법인·영업용 제한</td>
+                  <td>개인소유 화물·업무용 기준 연 1,000~7,000km 이하 구간 약 <strong>5.6%~29.7%</strong>대 (일부 보험사 친환경/전기차 추가 우대)</td>
+                  <td>승용차(최대 40%대, 연 1만~1.8만 km 이하)보다 화물차는 인정 거리 상한이 짧고(일부 7,000km 이하) 할인 폭이 작음</td>
+                </tr>
+                <tr>
+                  <td><strong>UBI 안전운전 점수 할인</strong></td>
+                  <td>TMAP·네이버지도·커넥티드카 등 최근 6개월 일정 거리(예: 500km 이상) 주행 및 70~95점 이상</td>
+                  <td>개인소유 4종 화물 업무용 기준 보험사별 약 <strong>3.0%~10.0%</strong>대 (부부/1인 한정·점수대별 차등; 승용 기준 최대 19~20%대)</td>
+                  <td>운행 앱 명의자와 기명피보험자 일치 필수; 영업용·법인차는 가입 불가한 상품이 다수</td>
+                </tr>
+                <tr>
+                  <td><strong>첨단안전장치 할인</strong></td>
+                  <td>출고 시 기본·옵션 장착된 전방충돌방지(FCW·AEB) 또는 차선이탈방지(LDWS·LKAS), 후측방 등</td>
+                  <td>화물 4종 업무용 기준 패키지 장착 시 약 <strong>7.3%~11.0%</strong>대 (단일 장치 약 3.3%~6.0%대; 영업용 화물4종 일부 약 4.7%대)</td>
+                  <td>사후 장착 블랙박스 내 차선이탈 경고 기능은 제외; 출고 순정 옵션 증빙 사진 제출 필요</td>
+                </tr>
+                <tr>
+                  <td><strong>블랙박스 · 차량 5부제 특약</strong></td>
+                  <td>고정 장착 블랙박스(사진 제출) / 2026년 4월 신설 차량 5부제 참여 약정</td>
+                  <td>블랙박스 업무용 약 <strong>1%</strong>대 (개인승용 약 2~4%대) / 차량 5부제 전 보험사 동일 <strong>연 2%</strong> 할인</td>
+                  <td>영업용·업무용 화물차의 차량 5부제·자녀할인·대중교통할인 적용 가능 여부는 보험사별 약관 확인 필수</td>
+                </tr>
+                <tr>
+                  <td><strong>전기차 배터리 신가보상 특약</strong></td>
+                  <td>포터2 일렉트릭 등 연식 제한(통상 4년 또는 10년 이하) 충족 및 자차 담보 가입 시 선택</td>
+                  <td>사고로 구동용 배터리 교체 시 <strong>감가상각액 전액</strong>(새 부품 가액 기준, 차량가액 한도 내) 보상</td>
+                  <td>자연 노후화·성능 저하·보증 수리는 제외; 특약 추가 보험료가 소액 발생</td>
+                </tr>
+                <tr>
+                  <td><strong>전기차 충전 중 사고·견인 확대</strong></td>
+                  <td>일렉트릭 모델 가입 시 기본 담보 포함 또는 별도 특약 선택</td>
+                  <td>충전 중 감전·화재·폭발 상해(자손/자상) 및 차량 손해(자차) 보상 / 방전·사고 시 견인거리 <strong>최대 100km</strong> 확대</td>
+                  <td>기본 긴급출동(10km 내외)만으로는 지방·고속도로 충전소 이동 시 초과 견인비 발생 가능</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="meta-line">
+            * 출처 기반 안내: 위 할인율 범위는 2026년 주요 손해보험사 공시(삼성화재·현대해상·KB손해보험·DB손해보험·한화손해보험 등) 및 금융당국 발표 기준이며, 보험시작일·연령·차종 세부 조건에 따라 달라지므로 가입 전 각 보험사 약관 및 다이렉트 견적에서 직접 확인해야 합니다.
+          </p>
+        </section>
+
+        <section id="sec-disputes">
+          <h2>4. 실무 분쟁·예외 기준 5대 체크포인트</h2>
+          <p>
+            포터2 보험료 비교 시 단순 최저가만 선택하면 사고 후 <strong>부속품 보상 누락, 유상운송 면책, 자기부담금 분쟁, 중도 변경 공백</strong>으로 수백만 원의 손실이 발생할 수 있습니다. 아래 다섯 가지 실무 분기점은 계약 체결 전 반드시 약관과 증권 문구를 대조해야 하는 핵심 예외 기준입니다.
+          </p>
+
+          <dl>
+            <dt>① 세부 트림·특장차 및 추가부속품 차량기준가액 분쟁</dt>
+            <dd>
+              포터2는 일반캡·슈퍼캡·더블캡·4WD·일렉트릭 외에도 내장탑차·윙바디·냉동탑차·파워게이트 등 특장 사양이 다양합니다. 출고 후 사제로 설치한 냉동기, 적재함 랙, 하이내장탑, 고급 블랙박스 등은 계약 전 <strong>추가부속품</strong>으로 가액을 신고해 보험료를 납부하지 않으면 사고 시 보상 대상에서 제외되거나 가액 한도 부족 분쟁이 발생합니다.
+            </dd>
+
+            <dt>② 단독명의 vs 공동명의 경력 인정 기준</dt>
+            <dd>
+              가족이나 동업자와 지분 99:1 또는 50:50 공동명의로 차량을 등록하더라도 자동차보험은 공동명의자 중 <strong>기명피보험자 1인의 요율·등급만 적용</strong>됩니다. 지분율이 보험료를 결정하지 않으며, 비기명 공동명의자가 추후 본인 명의 보험 가입 시 경력을 인정받으려면 반드시 <strong>가입경력 인정대상자(종피보험자, 계약당 최대 2명)</strong>로 등록해야 최대 3년 경력을 인정받을 수 있습니다. 또한 사고 할증을 회피하려고 갱신 시 공동명의자로 기명피보험자를 임의 변경하는 것은 약관상 제한됩니다.
+            </dd>
+
+            <dt>③ 자차 자기부담금 20%(최저 20만 원~최고 50만 원)와 물적사고 할증기준금액</dt>
+            <dd>
+              자기차량손해 처리 시 수리비의 20%(또는 30% 선택)를 부담하되 최저 20만 원, 최고 50만 원 한도가 적용됩니다(물적할증기준 200만 원 선택 기준). 한편 <strong>대물배상 지급액 + 자차 지급액(자기부담금 제외 보험사 지급분)</strong> 합산액이 물적할증기준금액(50·100·150·200만 원 중 선택)을 초과하면 사고점수 1점(1등급 하락)이 부과되고, 이하이면 0.5점이 부과되지만 0.5점 사고라도 <strong>사고건수별 특성요율</strong>로 3년간 보험료가 오를 수 있습니다. 소액 수리 시에는 갱신 전 보험금을 반납해 사고 이력을 지우는 <strong>환입 제도</strong> 활용 손익을 계산해야 합니다.
+            </dd>
+
+            <dt>④ 고출력·전기 화물차 및 수입차 수리 시 렌트/대차와 할증 분기점</dt>
+            <dd>
+              포터2 일렉트릭 등 전기차는 고전압 배터리팩 하부 충격만으로도 부분 수리가 불가능해 통교환이 이뤄지는 사례가 많아 단건 수리비가 물적할증기준금액(200만 원)을 쉽게 넘어갑니다. 반대로 포터2 운전자가 상대방 고가 수입차·수입 전기차를 추돌할 경우, 상대 차량 부품 수급 지연으로 수리 기간이 길어지면 동급 대여자동차 대차료(통상 출고 1년 미만 등 표준약관 기준·통상 25~30일 한도 내)까지 대물배상에서 지급되어 대물 2억 원 한도를 초과할 위험이 있습니다. 참고로 영업용 화물차의 자차 처리 시에는 휴차료가 기본 담보로 보장되지 않으며, 상대 과실 사고 시 대차료 또는 휴차료 산정 기준이 자가용과 다르게 적용됩니다.
+            </dd>
+
+            <dt>⑤ 운전자 변경·특약 가입 중도 변경 효력 시점 및 법인 세무 예외</dt>
+            <dd>
+              자동차보험에서 운전자 범위 변경이나 <strong>단기운전자확대특약</strong>은 일반적으로 신청일 당일이 아니라 <strong>신청 다음 날 0시(24시)</strong>부터 보장 효력이 개시되므로 당일 운행 전 반드시 증권상 효력 개시 시각을 확인해야 합니다(일부 보험사의 실시간 특약 또는 타인차량용 원데이자동차보험은 즉시 개시 가능). 아울러 법인 소유 포터2는 「개별소비세법」상 업무용승용차에 해당하지 않아 임직원 전용 자동차보험 특약에 가입하지 않고 누구나 운전으로 가입해도 법인세 비용 인정 불이익이 없습니다.
+            </dd>
+          </dl>
+        </section>
+
+        <section id="sec-laws-2027">
+          <h2>5. 2027년 적용 최신 자동차·전기차 보험 제도 근거</h2>
+          <p>
+            2027년도 자동차보험 가입 및 갱신 시에는 2026년 중·하반기에 시행된 정부 정책성 보험과 개정 표준약관, 그리고 화물차·세법 관련 법령이 그대로 적용됩니다. 특히 포터2 일렉트릭 차주는 화재 배상 책임 구조의 변화를, 모든 포터2 차주는 경상환자 치료 심사 강화에 따른 대인배상 손해 구조 변화를 정확히 인지해야 합니다.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>표 4. 2027년 포터2(화물·전기차) 보험 적용 주요 법령 및 최신 제도 근거</caption>
+              <thead>
+                <tr>
+                  <th>법령 · 공식 제도명</th>
+                  <th>시행·적용 시기</th>
+                  <th>핵심 내용 및 포터2 차주 영향</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>전기자동차 화재안심보험</strong><br />(기후에너지환경부·국토교통부·제작사)</td>
+                  <td>2026년 7월 1일 시행 (3년간 운영)</td>
+                  <td>최초 등록 후 만 10년 이내 전기차가 주차·충전 중 화재로 제3자 대물 피해 발생 시 원인 규명 전이라도 <strong>사고당 최대 150억 원(연간 450억 원)</strong> 우선 보상; 보조금 대상 제작사 차량 자동 적용(차주 추가 보험료 0원). 단, 주행 중 사고·자차 손해는 일반 자동차보험 필수.</td>
+                </tr>
+                <tr>
+                  <td><strong>금융감독원 자동차보험 표준약관 개정</strong><br />(경상환자 8주 초과 치료 심사제)</td>
+                  <td>2026년 9월 10일 시행</td>
+                  <td>상해등급 12~14급 경상환자(단순 염좌·타박상)가 8주 초과 치료를 받으려면 사고일로부터 7주 이내 서류 제출 및 <strong>자동차손해배상진흥원</strong> 전문의료인 검토 필요; 관행적 향후치료비는 상해 1~11급 중상환자로 한정.</td>
+                </tr>
+                <tr>
+                  <td><strong>자동차손해배상 보장법</strong></td>
+                  <td>상시 의무 적용</td>
+                  <td>의무보험(대인배상Ⅰ 및 대물배상 2,000만 원 이상) 미가입 시 과태료 및 운행 금지 처분 근거; 무보험 운행 및 책임보험 한도 초과 피해 방지 기준.</td>
+                </tr>
+                <tr>
+                  <td><strong>보험개발원 차량모델등급 및 차량기준가액표</strong></td>
+                  <td>연간·분기별 갱신</td>
+                  <td>차량별 손상성·수리성 기반 1~26등급 자차 요율 차등화 및 분기별 차량가액 산정; 포터2 일렉트릭·LPG·특장 트림별 자차 보험료 기초 데이터.</td>
+                </tr>
+                <tr>
+                  <td><strong>자동차보험 경력인정제도 및 청년층 가입 절차 개편</strong></td>
+                  <td>2026년 11월 개편 적용</td>
+                  <td>비대면·대면 채널에서 만 19~34세 가입자에게 종피보험자·군 운전병·장기렌터카 경력(최대 3년) 및 할인특약 사전 안내 의무 강화.</td>
+                </tr>
+                <tr>
+                  <td><strong>화물자동차 운수사업법 · 개별소비세법</strong></td>
+                  <td>상시 적용</td>
+                  <td>자가용 포터2의 불법 유상운송 금지(유상 운송 시 영업용 등록·영업용 보험 필수); 화물차는 개별소비세 비과세 대상이므로 법인 소유 시 임직원 전용특약 의무 제외.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec-simulations">
+          <h2>6. 조건 변경 전/후 실전 시뮬레이션 3건</h2>
+          <p>
+            특정 개인의 확정 보험료는 보험사별 손해율과 분기별 차량모델등급에 따라 달라지므로, 아래 시뮬레이션은 확인된 공식 요율 구조와 <strong>기준 보험료 지수(100.0)</strong> 대비 상대 증감 모델로 구성했습니다. 실제 원 단위 납부액 산출은 <strong>[직접 확인 필요: 손해보험협회 보험다모아 및 각 보험사 다이렉트 공식 조회]</strong>를 통해 본인 명의로 대조해야 합니다.
+          </p>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 1. 첫차 기준(가입경력 인정제도 등록 전 vs 후) 요율·할인 변화</h3>
+            <p>
+              <strong>전제 조건:</strong> 만 28세 개인사업자가 포터2(개인소유 업무용 4종 화물, 기명피보험자 1인 한정)를 생애 첫 본인 명의 차량으로 등록. 부모님 자차 보험에 3년 이상 종피보험자로 등록되어 있었고, 해당 기간 전체 피보험자 무사고 조건 충족.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <caption>표 5. 시뮬레이션 1 — 가입경력 인정 등록 전 vs 등록 후 요율 및 보험료 지수 비교</caption>
+                <thead>
+                  <tr>
+                    <th>구분 항목</th>
+                    <th>변경 전 (경력 미인정 · 최초 가입)</th>
+                    <th>변경 후 (3년 경력 · 무사고 인정 등록)</th>
+                    <th>변화 결과</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>보험가입경력 요율</strong><br />(참조순보험요율 기준)</td>
+                    <td>1년 미만 적용: <strong>100.0%</strong></td>
+                    <td>3년 이상 적용: <strong>71.1%</strong></td>
+                    <td>경력요율 자체 <strong>-28.9%p</strong> 절감</td>
+                  </tr>
+                  <tr>
+                    <td><strong>할인·할증 등급 및 무사고 경력</strong></td>
+                    <td>최초 <strong>11Z등급</strong> 시작</td>
+                    <td>부모 보험 3년 무사고 경력 반영 (우량할인 반영)</td>
+                    <td>무사고 등급 이동에 따른 추가 할인 적용</td>
+                  </tr>
+                  <tr>
+                    <td><strong>체감 총 보험료 지수 모델</strong></td>
+                    <td>기준 지수 <strong>100.0</strong></td>
+                    <td>약 <strong>54.0 ~ 71.1</strong> 수준 (금감원 28세 아반떼 사례 133만 원→71.6만 원 약 46.1% 절감 구조 준용)</td>
+                    <td>경력 인정만으로도 초기 부담 약 <strong>29~46%</strong> 수준 경감 가능</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              <strong>실무 팁:</strong> 만약 경력 인정 등록을 누락한 채 먼저 포터2 보험에 가입했더라도, 가입 이후에 보험사 고객센터·앱으로 종피보험자 경력 또는 군 운전병 경력을 사후 신청해 초과 납부한 보험료를 정산 환급받을 수 있습니다.
+            </p>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 2. 대물배상 2억 원 vs 10억 원 설정 및 고가차·화재 배상 한도 비교</h3>
+            <p>
+              <strong>전제 조건:</strong> 포터2 일렉트릭(공차중량 약 1.97톤 이상, 최대 적재 시 총중량 증가)을 도심 배송·자재 운반용으로 운행하는 만 40세 기명1인(무사고 3년 이상). 비교 대상: 대물배상 2억 원 vs 10억 원 설정.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <caption>표 6. 시뮬레이션 2 — 대물배상 2억 원 vs 10억 원 설정 시 비용·사고 보장 한도 비교</caption>
+                <thead>
+                  <tr>
+                    <th>구분 항목</th>
+                    <th>대물배상 2억 원 설정</th>
+                    <th>대물배상 10억 원 설정</th>
+                    <th>비교 결론</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>총 보험료 지수 변화</strong></td>
+                    <td>기준 지수 <strong>100.0</strong></td>
+                    <td>약 <strong>101.0 ~ 103.0</strong> (연간 추가 비용은 통상 전체 보험료의 1~3% 이내 소폭 증가)</td>
+                    <td>실제 원 단위 차액은 [직접 확인 필요: 보험다모아 견적 비교]</td>
+                  </tr>
+                  <tr>
+                    <td><strong>주행 중 고가 수입차·다중 추돌</strong></td>
+                    <td>사고당 <strong>2억 원</strong>까지 보상 (초과액 자비 배상)</td>
+                    <td>사고당 <strong>10억 원</strong>까지 보상</td>
+                    <td>신차 2억 원대 수입 전기차·다중 추돌 및 대차료·휴업손해 합산 시 2억 원 초과 위험 방어</td>
+                  </tr>
+                  <tr>
+                    <td><strong>주차·충전 중 배터리 화재 사고</strong></td>
+                    <td>화재안심보험(등록 10년 내 최대 150억 원) 우선 보상; 미대상 차량은 2억 원 한도</td>
+                    <td>화재안심보험 미대상(10년 초과 등) 또는 복합 배상 분쟁 시 10억 원 완충</td>
+                    <td>화재안심보험과 별개로 주행 중 화재·충돌 사고는 자동차보험 대물 한도만 작동</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              <strong>실무 팁:</strong> 화물차는 승용차 대비 제동거리가 길고 적재물 낙하·후진 사고 위험이 높으므로, 연간 1~3% 수준의 소폭 추가 부담으로 대물배상 10억 원(최소 5억 원 이상)을 선택하는 편이 손익분기점 측면에서 압도적으로 유리합니다.
+            </p>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 3. 특약 조합 할인 및 자차 자기부담금·물적할증(200만 원) 분기점</h3>
+            <p>
+              <strong>전제 조건:</strong> 포터2 일렉트릭 개인소유 업무용(4종 화물), 만 35세 이상 부부한정, 자기차량손해 가입(자기부담금 20% · 최저 20만 원 ~ 최고 50만 원, 물적사고 할증기준금액 200만 원), 출고 순정 전방충돌방지(FCA)+차선이탈방지(LKA) 장착.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <caption>표 7. 시뮬레이션 3-A — 화물 4종·전기차 특약 적용 전/후 체감 보험료 지수 비교</caption>
+                <thead>
+                  <tr>
+                    <th>적용 단계</th>
+                    <th>반영 특약 항목 (할인율 범위 예시)</th>
+                    <th>보험료 지수 변화 (연환산 기준)</th>
+                    <th>지급 방식 구분</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>할인 특약 미적용</strong></td>
+                    <td>기본 담보(대인·대물·자상·자차·무보험)만 가입</td>
+                    <td>기준 지수 <strong>100.0</strong></td>
+                    <td>선납 확정 보험료</td>
+                  </tr>
+                  <tr>
+                    <td><strong>선할인(가입 시 즉시)</strong></td>
+                    <td>첨단안전장치(FCA+LKA, 화물4종 약 7.3~11%대) + UBI 안전운전(90점+, 화물4종 약 7~10%대) + 블랙박스(업무용 약 1%대)</td>
+                    <td>복합 할인 적용 시 약 <strong>81.0 ~ 85.0</strong> 수준 (담보·보험사별 산식 상이)</td>
+                    <td>가입 즉시 할인 적용(긴급출동 등 일부 특약 제외)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>후정산(만기 환급 포함)</strong></td>
+                    <td>상기 선할인 + 개인소유 화물 마일리지(연 5,000km 이하 약 8.8~15%대, 보험사별 친환경 우대 시 추가)</td>
+                    <td>환급 반영 후 체감 지수 약 <strong>69.0 ~ 77.0</strong> 수준</td>
+                    <td>만기 시 계기판 사진 제출 후 계좌 환급</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <caption>표 8. 시뮬레이션 3-B — 자차 수리비 구간별 자기부담금(20%, 20만~50만 원) 및 할증 분기점</caption>
+                <thead>
+                  <tr>
+                    <th>단독 자차 수리비 발생액</th>
+                    <th>자기부담금 20% 계산</th>
+                    <th>실제 본인 부담금 (하한·상한 적용)</th>
+                    <th>보험사 자차 지급액</th>
+                    <th>물적할증(200만 원) 기준 및 처리 전략</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>50만 원</strong><br />(범퍼·사이드미러 경미 손상)</td>
+                    <td>10만 원</td>
+                    <td><strong>20만 원</strong> (최저 한도 적용)</td>
+                    <td>30만 원</td>
+                    <td>0.5점(등급 유지)이나 사고건수 특성요율 할증 가능 → 3년 할증액 비교 후 <strong>자비 수리</strong> 유리한 경우 다수</td>
+                  </tr>
+                  <tr>
+                    <td><strong>150만 원</strong><br />(적재함 도어·판금 도장)</td>
+                    <td>30만 원</td>
+                    <td><strong>30만 원</strong> (20% 정률 적용)</td>
+                    <td>120만 원</td>
+                    <td>보험사 지급액 120만 원 ≤ 200만 원 → 0.5점(등급 유지) + 건수요율 영향 확인</td>
+                  </tr>
+                  <tr>
+                    <td><strong>300만 원</strong><br />(전방 센서·범퍼·램프 파손)</td>
+                    <td>60만 원</td>
+                    <td><strong>50만 원</strong> (최고 한도 적용)</td>
+                    <td>250만 원</td>
+                    <td>보험사 지급액 250만 원 &gt; 200만 원 → <strong>1점(1등급 하락, 약 +7%대 이상 인상)</strong> 및 건수요율 반영</td>
+                  </tr>
+                  <tr>
+                    <td><strong>1,000만 원+</strong><br />(구동용 배터리 하부 파손 교체)</td>
+                    <td>200만 원+</td>
+                    <td><strong>50만 원</strong> (최고 한도 적용)</td>
+                    <td>950만 원+</td>
+                    <td>고액 손해 방어 구간(배터리 신가보상 특약 가입 시 감가상각 없이 새 배터리 가액 기준 보상)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="sec-faq">
+          <h2>7. 자주 묻는 질문 (FAQ)</h2>
+
+          <div class="faq-item">
+            <h3>포터2 일렉트릭과 포터2 LPG 중 어떤 모델이 자동차보험료가 더 비싼가요?</h3>
+            <p>
+              동일 운전자 조건과 담보 구성에서는 출고가격과 차량기준가액이 약 2배 높은 <strong>포터2 일렉트릭의 자기차량손해(자차) 보험료가 포터2 LPG보다 높게 산출되는 경향</strong>이 있습니다. 다만 마일리지 전기차 추가 할인이나 첨단안전장치 장착 할인, 보험사별 화물 4종 손해율 차이에 따라 최종 합계 보험료 격차는 달라지므로 동일 조건으로 직접 비교 견적을 확인해야 합니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>1톤 화물차 포터2를 개인소유 업무용으로 가입할 때도 마일리지나 안전운전 할인을 받을 수 있나요?</h3>
+            <p>
+              개인소유 초소형·경·4종 화물차로 업무용 자동차보험에 가입하면 주요 손해보험사의 <strong>마일리지(주행거리) 특약, UBI 안전운전 점수 특약, 첨단안전장치(FCA·LKA) 및 블랙박스 할인</strong>을 대부분 적용받을 수 있습니다. 단, 승용차와 달리 마일리지 인정 주행거리 상한이 짧거나(일부 보험사 연 7,000km 이하 등) 안전운전·블랙박스 할인율이 업무용 별도 요율로 낮게 책정되며 법인·영업용 화물차는 일부 특약 가입이 제한됩니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>개인용이나 업무용으로 가입한 포터2로 유상 배달이나 용달 영업을 하면 어떻게 되나요?</h3>
+            <p>
+              자가용(비사업용) 업무용 자동차보험에 가입한 포터2로 요금이나 대가를 받고 반복적으로 화물을 운송하는 유상운송 중 사고를 내면 <strong>대인배상Ⅱ·대물배상·자기차량손해 등 임의보험 보상이 면책(거절)</strong>될 수 있습니다. 유상 운송에 사용하려면 화물자동차 운수사업법상 영업용 번호판 등록과 영업용 자동차보험 가입이 필수입니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>전기차 화재안심보험이 적용되면 포터2 일렉트릭의 대물배상 한도를 낮춰도 괜찮나요?</h3>
+            <p>
+              전기차 화재안심보험이 적용되더라도 포터2 일렉트릭의 자동차보험 대물배상 한도는 <strong>최소 5억 원에서 10억 원 이상</strong>으로 설정하는 것이 안전합니다. 전기차 화재안심보험은 최초 등록 후 만 10년 이내 차량의 주차·충전 중 화재로 인한 제3자 대물 피해만 보장하므로, 주행 중 고가 수입차 추돌이나 교차로 다중 추돌 손해는 개인 자동차보험 대물배상 한도 내에서만 보상되기 때문입니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>포터2 일렉트릭 배터리 신가보상 특약은 주행거리 증가에 따른 배터리 노후화도 보상하나요?</h3>
+            <p>
+              전기차 배터리 신가보상 특약은 교통사고 등 보험증권에서 정한 우연한 사고로 구동용 배터리가 직접 파손되어 새 부품으로 교체해야 할 때 감가상각액을 보상하는 특약입니다. <strong>주행거리 누적에 따른 자연적인 배터리 성능 저하(SOH 하락)나 노후화, 제조 결함</strong>으로 인한 교체는 보상 대상에서 제외됩니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>자차 수리비가 50만 원이나 300만 원이 나왔을 때 자기부담금 20%는 실제로 얼마를 내나요?</h3>
+            <p>
+              자기차량손해 자기부담금 20%(최저 20만 원~최고 50만 원) 조건에서는 <strong>수리비가 50만 원일 때 계산값(10만 원)이 아닌 최저 한도 20만 원을 부담하고, 수리비가 300만 원일 때는 계산값(60만 원)이 아닌 최고 한도 50만 원만 부담</strong>합니다. 수리비가 100만 원 초과 250만 원 미만 구간에서만 정확히 수리비의 20%를 부담하게 됩니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>부모님과 공동명의로 등록하거나 운전자를 중도 추가할 때 경력 인정과 보장 효력은 언제부터 생기나요?</h3>
+            <p>
+              공동명의 차량이라도 자동차보험의 기명피보험자 1인 기준으로 요율이 산정되므로 다른 공동명의자가 추후 본인 보험 가입 시 경력을 인정받으려면 <strong>종피보험자(가입경력 인정대상자)로 별도 등록</strong>해야 합니다. 또한 운전자 범위 변경이나 단기운전자확대특약은 일반적으로 <strong>신청 다음 날 0시(24시)</strong>부터 보장 효력이 발생하며, 즉시 보장이 필요할 때는 보험사의 실시간 변경 지원 여부나 원데이자동차보험을 별도로 확인해야 합니다.
+            </p>
+          </div>
+        </section>
+      </article>
     </main>
-  </body>
+
+    <footer class="page-footer">
+      <p>
+        <strong>정보 고지 및 면책 안내:</strong> 본 문서는 2027년도 자동차보험 신규·갱신 대비 정보 제공을 목적으로 작성되었으며, 특정 보험사의 상품 권유나 법적·세무적 자문을 대신하지 않습니다. 실제 보험료, 할인율, 특약 인수 기준 및 차량기준가액은 가입 시점의 개별 운전자 조건과 보험회사별 약관에 따라 달라지므로, 계약 체결 전 반드시 손해보험협회 공시 자료, 보험개발원 조회 시스템 및 해당 보험회사의 상품설명서·약관을 직접 확인하시기 바랍니다.
+      </p>
+      <p>
+        <strong>참고 공적 출처:</strong> 금융위원회 · 금융감독원 자동차보험 표준약관 · 보험개발원 차량기준가액표 및 차량모델등급 제도 · 손해보험협회 자동차보험 공시 · 기후에너지환경부 및 국토교통부 전기자동차 화재안심보험 · 자동차손해배상 보장법 · 화물자동차 운수사업법 · 개별소비세법
+      </p>
+      <p>문서 최종 확인 기준일: <time datetime="2026-12-26" data-auto-date="latest">2026-12-26</time></p>
+    </footer>
+  </div>
+</body>
 </html>
